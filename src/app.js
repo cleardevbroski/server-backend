@@ -118,6 +118,7 @@ app.use("/api/channel-partner-auth", require("./routes/channelPartnerAuth"));
 app.use("/api/channel-partner-leads", require("./routes/channelPartnerLeads"));
 app.use("/api/cp-crm", require("./routes/cpCrm"));
 app.use("/api/cp-prospects", require("./routes/cpProspects"));
+app.use("/api/hot-follow-up", require("./routes/hotFollowUp"));
 app.use("/api/cp-admin-campaigns", require("./routes/cpAdminCampaigns"));
 app.use("/api/analytics", analyticsRoutes);
 app.use("/api/client-activity", require("./routes/clientActivity"));
